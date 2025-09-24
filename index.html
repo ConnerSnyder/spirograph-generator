@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spirograph Generator</title>
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      overflow: hidden;
+      color: #fff;
+      font-family: sans-serif;
+    }
+    #controls {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(0,0,0,0.5);
+      padding: 10px;
+      border-radius: 8px;
+    }
+    label, input {
+      display: block;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <div id="controls">
+    <label>R (Outer Radius): <input type="range" id="R" min="50" max="300" value="150"></label>
+    <label>r (Inner Radius): <input type="range" id="r" min="10" max="150" value="60"></label>
+    <label>d (Pen Distance): <input type="range" id="d" min="10" max="150" value="90"></label>
+    <button onclick="reset()">Reset</button>
+  </div>
+  <script src="spirograph.js"></script>
+</body>
+</html>
+#click index.html and press open with live server to see the spirograph generator in action
